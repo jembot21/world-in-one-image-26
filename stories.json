@@ -1,0 +1,183 @@
+{
+  "date": "Thursday 26 November 2026",
+  "leads": [
+    {
+      "kicker": "US · WEATHER",
+      "headline": "Nor'easter Halts Parade, Cuts Power to 961,000",
+      "body": "Nor'easter: 70 mph East Coast gusts, 961,000 without power; New York moved Macy's parade to Saturday.",
+      "stat": "961,000 dark",
+      "scene": "storm"
+    },
+    {
+      "kicker": "UKRAINE WAR",
+      "headline": "Russia Fires 113 Drones, Missiles Overnight",
+      "body": "Russia fired 113 drones, missiles overnight; Ukraine downed 87, 76 jet-powered; two died in Kharkiv, seven hurt in Kyiv.",
+      "stat": "87 of 113 downed",
+      "scene": "drones"
+    },
+    {
+      "kicker": "GAZA",
+      "headline": "Nine Killed as Ceasefire Holds Uneasily",
+      "body": "Gaza strikes, gunfire killed at least nine overnight; deputy education minister Khaled Abu Nada, wife died in Deir al-Balah, medics said.",
+      "stat": "9 killed",
+      "scene": "gaza"
+    },
+    {
+      "kicker": "EGYPT",
+      "headline": "Giza Tanker Fire Kills 31",
+      "body": "Giza ring-road fuel tanker overturned, burned near Cairo, killing 31, hurting 21, Egypt's health ministry said.",
+      "stat": "31 dead, 21 hurt",
+      "scene": "fire"
+    },
+    {
+      "kicker": "GULF",
+      "headline": "Two Italians Killed in Kuwait Drone Strike",
+      "body": "Two Italian Rheinmetall technicians died servicing Skyguard defences in Iran-blamed Kuwait drone strike; tanker saw Dubai blast.",
+      "stat": "Two killed",
+      "scene": "gulf"
+    },
+    {
+      "kicker": "INDIA",
+      "headline": "Mumbai Marks 26/11, 18 Years On",
+      "body": "Wreaths laid at Mumbai's Taj Mahal Palace for 2008 attacks, 166 dead; France, Israel, US envoys attended.",
+      "stat": "166 dead in 2008",
+      "scene": "mumbai"
+    },
+    {
+      "kicker": "US · POLITICS",
+      "headline": "President Calls GDP Figures Fabricated",
+      "body": "US growth revised to 4.3% from 3.4%; next day the president called it fabricated, demanded an inquiry.",
+      "stat": "4.3%, up from 3.4%",
+      "scene": "probe"
+    },
+    {
+      "kicker": "S KOREA · ECONOMY",
+      "headline": "Bank of Korea Lifts Rate to 3.25%",
+      "body": "Bank of Korea raised base rate to 3.25%, 5-2, a third rise this year, citing AI chip export pressure.",
+      "stat": "3.25% · third rise",
+      "scene": "rates"
+    },
+    {
+      "kicker": "SPORT · NFL",
+      "headline": "Three Thanksgiving Games, Three Late Thrillers",
+      "body": "Chicago beat Detroit 39-35, touchdown at 0:03; Philadelphia rallied from 21 down past Dallas; Buffalo beat Kansas City 13-10.",
+      "stat": "174 points",
+      "scene": "football"
+    },
+    {
+      "kicker": "CHESS · WORLD CUP",
+      "headline": "Gukesh and Sindarov Draw Game 3",
+      "body": "Chess World Cup final Game 3, Berlin-style Ruy Lopez, drawn in 60 moves; Gukesh, Sindarov tied 1.5-1.5.",
+      "stat": "1.5-1.5, 60 moves",
+      "scene": "chess"
+    }
+  ],
+  "numbers": [
+    {
+      "figure": "961,000",
+      "caption": "storm peak: homes, firms dark"
+    },
+    {
+      "figure": "2,461",
+      "caption": "US flights delayed, 459 cancelled"
+    },
+    {
+      "figure": "113",
+      "caption": "drones, missiles fired at Ukraine"
+    },
+    {
+      "figure": "31",
+      "caption": "killed in Cairo-area tanker fire"
+    },
+    {
+      "figure": "18",
+      "caption": "years since Mumbai's 26/11"
+    },
+    {
+      "figure": "4.3%",
+      "caption": "revised US growth, from 3.4%"
+    },
+    {
+      "figure": "3.25%",
+      "caption": "Bank of Korea rate, post-rise"
+    },
+    {
+      "figure": "174",
+      "caption": "points, three Thanksgiving games"
+    }
+  ],
+  "briefs": [
+    {
+      "headline": "DEPARDIEU",
+      "body": "Paris judges send Gérard Depardieu to trial over 2018 rape allegation he denies."
+    },
+    {
+      "headline": "REARMS",
+      "body": "Five European countries jointly buy 430 CV90 fighting vehicles."
+    },
+    {
+      "headline": "MYANMAR · ICJ",
+      "body": "Myanmar disputes parts of ICJ ruling in Gambia's Rohingya case."
+    },
+    {
+      "headline": "GUINEA-BISSAU",
+      "body": "Guinea-Bissau junta defers civilian rule until 2028."
+    },
+    {
+      "headline": "CHANNEL",
+      "body": "BBC: German boat dealer key Channel smuggling supplier."
+    },
+    {
+      "headline": "ECB",
+      "body": "Spain's Hernández de Cos named next ECB president."
+    },
+    {
+      "headline": "SERBIA VOTE",
+      "body": "Serbia sets 27 December presidential election."
+    },
+    {
+      "headline": "HIMALAYA",
+      "body": "Indian troops seek dozens missing; Himalayan flash flood kills at least four."
+    },
+    {
+      "headline": "TYPHOID",
+      "body": "Bangladesh starts nationwide drug-resistant typhoid vaccination."
+    },
+    {
+      "headline": "MIAMI",
+      "body": "FAA halts Miami flights after FedEx cargo plane runway excursion."
+    },
+    {
+      "headline": "TAYLOR",
+      "body": "Duran Duran founding guitarist Andy Taylor dies at 65."
+    },
+    {
+      "headline": "HEATHROW",
+      "body": "MPs press Heathrow third-runway changes: climate, cost, transport."
+    },
+    {
+      "headline": "KUSHNER",
+      "body": "US envoy Jared Kushner urges Israel to swap war mindset for economic diplomacy."
+    },
+    {
+      "headline": "REMAINS",
+      "body": "Russia, Ukraine swap 250 bodies for 22."
+    },
+    {
+      "headline": "PYONGYANG",
+      "body": "Kim Jong Un tours nuclear sites, vows bigger arsenal: state media."
+    },
+    {
+      "headline": "INDIAN OCEAN",
+      "body": "India chairs Indian Ocean Rim talks in Delhi, reviews Mauritius ties."
+    },
+    {
+      "headline": "TARIFFS",
+      "body": "China, EU, Brazil resist US tariffs up to 20%."
+    },
+    {
+      "headline": "BANGKOK",
+      "body": "Nine hurt in Bangkok refinery explosion."
+    }
+  ]
+}
