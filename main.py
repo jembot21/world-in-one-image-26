@@ -126,7 +126,7 @@ def ensure_pillow() -> None:
                 name = info.filename
                 if name.endswith("/"):
                     continue
-                if not name.startswith("PIL/"):
+                if not (name.startswith("PIL/") or name.startswith("pillow.libs/")):
                     continue
                 out = os.path.join(tmp, name)
                 os.makedirs(os.path.dirname(out), exist_ok=True)
